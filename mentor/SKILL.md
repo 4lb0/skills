@@ -1,6 +1,6 @@
 ---
 name: mentor
-description: Genera un documento estructurado de objetivos para sesiones de mentoría tech a partir del CV y metas del mentee.
+description: Genera un documento de objetivos para sesiones de mentoría tech a partir del CV y metas del mentee.
 ---
 
 # Definición de Objetivos de Mentoría

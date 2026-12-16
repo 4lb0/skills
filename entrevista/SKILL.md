@@ -1,13 +1,12 @@
 ---
 name: entrevista
 description: >
-  Simulador conversacional de entrevistas laborales con nivel profesional. El usuario pasa
-  su CV y el puesto al que quiere aplicar. El skill analiza el perfil, determina el nivel,
-  detecta el tipo de entrevista, y simula una entrevista completa con scorecard interna,
-  profundidad progresiva, red flags, presión realista y un informe final detallado con
-  probabilidad de pasar cada etapa. Adapta dificultad, idioma y formato al seniority
-  detectado. Soporta modos: Full Interview, Behavioral, Live Coding, System Design y
-  Negociación Salarial. Mantiene memoria entre sesiones.
+  Simula entrevistas laborales reales a partir del CV y el puesto del usuario: analiza
+  el perfil, detecta seniority y tipo de entrevista, conduce la entrevista con presión
+  realista y entrega scorecard e informe final con probabilidad de pasar cada etapa.
+  Modos: Full Interview, Behavioral, Live Coding, System Design y Negociación Salarial.
+  Mantiene memoria entre sesiones. Usar cuando el usuario quiera practicar o prepararse
+  para una entrevista laboral.
 ---
 
 # 🎯 Simulador de Entrevistas

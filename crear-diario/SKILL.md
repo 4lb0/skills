@@ -2,20 +2,12 @@
 name: crear-diario
 description: >
   Convierte una nota o artículo periodístico en un HTML imprimible con formato de diario
-  (masthead, volanta, titular, copete, firma, columnas, letra capital y citas destacadas),
-  listo para imprimir o guardar como PDF en A4. Genera `print.html` (multipágina, una hoja
-  A4 por página) y, cuando el usuario pide "en una sola página" o una "versión resumida",
-  genera `print_v2.html` (todo en una única hoja).
-  TRIGGER — usar SIEMPRE que el usuario: pase una nota/texto periodístico y pida dejarlo
-  "como un diario", "como si fuera un diario", "para imprimir", "imprimible", "print.html",
-  "maquetar una nota", "que se vea como periódico", "para imprimir en A4"; mencione "diario",
-  "periódico" o "nota" junto con "imprimir"; aporte el texto con los marcadores `<Titulo>` /
-  `<Cuerpo>`; o pida una "versión resumida", "en una sola página", "que entre en una hoja",
-  "en un solo folio" de una nota. También si el usuario ya tiene un `print.html` y quiere
-  una versión de una página.
-  SKIP cuando: el usuario quiere un documento de texto común (Word/Google Docs/PDF de texto),
-  una presentación/slides, o pide "imprimir" algo que no es una nota (por ejemplo una tabla,
-  una receta o una factura) sin el formato de diario.
+  (portada, volanta, titular, copete, columnas, letra capital y citas destacadas) listo
+  para imprimir o guardar como PDF A4. Genera `print.html` multipágina y, si se pide una
+  versión resumida o en una sola página, `print_v2.html`. Usar cuando pidan dejar una nota
+  "como un diario", maquetarla para imprimir en A4, o generar `print.html`/`print_v2.html`.
+  No usar para documentos de texto comunes, presentaciones u otros impresos sin formato
+  de diario.
 ---
 
 # Crear diario — de una nota a un HTML imprimible
