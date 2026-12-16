@@ -33,6 +33,19 @@ Un PM virtual con tono insistente para gestionar proyectos personales. Guía al
 usuario con dailies, plannings y seguimiento de tareas. Se activa diciendo "Hola
 Loro" y se mantiene activo durante toda la conversación.
 
+## 📄 readme
+
+```
+npx skills add https://github.com/4lb0/skills --skill readme
+```
+
+Crea, audita y reescribe el `README.md` de cualquier repositorio con un
+estándar verificable. Inspecciona manifiestos, scripts, CI, variables de
+entorno y licencia para no inventar datos, aplica un checklist de 16 reglas con
+severidades `BLOCKER`/`WARN`/`INFO`, y entrega el README final, un diff
+resumido y las preguntas abiertas que requieren input humano. Incluye una
+plantilla base en `assets/README.tpl`.
+
 ## 📰 crear-diario
 
 ```
