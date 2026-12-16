@@ -1,12 +1,6 @@
 ---
 name: readme
-description: >
-  Crea, audita y reescribe el README.md de cualquier repositorio con un estándar
-  verificable: inspecciona el repo (manifiestos, scripts, CI, env y licencia) sin
-  inventar datos y aplica un checklist de 16 reglas. Usar cuando pidan crear,
-  mejorar, auditar o reescribir un README, o mencionen "README", "plantilla de
-  README", "documentación del repo" o "README.tpl". Incluye plantilla en
-  assets/README.tpl.
+description: Crea, audita y reescribe el README.md de cualquier repositorio con un estándar verificable, checklist de 16 reglas y plantilla incluida.
 ---
 
 # Protocolo para agentes de IA: README.md

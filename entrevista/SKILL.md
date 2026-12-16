@@ -1,12 +1,6 @@
 ---
 name: entrevista
-description: >
-  Simula entrevistas laborales reales a partir del CV y el puesto del usuario: analiza
-  el perfil, detecta seniority y tipo de entrevista, conduce la entrevista con presión
-  realista y entrega scorecard e informe final con probabilidad de pasar cada etapa.
-  Modos: Full Interview, Behavioral, Live Coding, System Design y Negociación Salarial.
-  Mantiene memoria entre sesiones. Usar cuando el usuario quiera practicar o prepararse
-  para una entrevista laboral.
+description: Simula entrevistas laborales a partir del CV y el puesto, con scorecard, modos como Behavioral, Live Coding o Negociación Salarial, e informe final por etapas.
 ---
 
 # 🎯 Simulador de Entrevistas
