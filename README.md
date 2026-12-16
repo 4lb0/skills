@@ -6,6 +6,8 @@ curaduría de READMEs.
 
 [![License: CC0 1.0](https://img.shields.io/badge/license-CC0%201.0-lightgrey.svg)](LICENSE)
 
+![Demo de Loro en OpenCode](docs/demo.gif)
+
 ## Instalación
 
 Requisitos: Node.js (para `npx`).
